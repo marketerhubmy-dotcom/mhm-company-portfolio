@@ -57,17 +57,19 @@
     function data() {
       var topics = Array.prototype.slice.call(form.querySelectorAll('input[name="topic"]:checked')).map(function (i) { return i.value; });
       var level = (form.querySelector('input[name="level"]:checked') || {}).value || '';
-      return { topics: topics, level: level, name: name.value.trim(), biz: form.elements.biz.value.trim(), goal: form.elements.goal.value.trim(), time: form.elements.time.value };
+      var plan = (form.querySelector('input[name="plan"]:checked') || {}).value || '';
+      return { plan: plan, topics: topics, level: level, name: name.value.trim(), biz: form.elements.biz.value.trim(), goal: form.elements.goal.value.trim(), time: form.elements.time.value };
     }
     function message(d) {
       var lines = ['Salam MHM CENTER, saya berminat dengan sesi bimbingan 1-on-1.', ''];
       lines.push('Nama: ' + (d.name || '…'));
+      lines.push('Pakej: ' + d.plan);
       if (d.biz) lines.push('Bisnes: ' + d.biz);
       lines.push('Topik: ' + (d.topics.length ? d.topics.join(', ') : '…'));
       lines.push('Tahap: ' + d.level);
       if (d.goal) lines.push('Nak selesaikan: ' + d.goal);
       lines.push('Masa sesuai: ' + d.time);
-      lines.push('', 'Boleh maklumkan harga dan slot yang ada?');
+      lines.push('', /Belum pasti/.test(d.plan) ? 'Boleh cadangkan pakej yang sesuai dan slot yang ada?' : 'Boleh maklumkan slot yang ada?');
       return lines.join('\n');
     }
     function render() { preview.textContent = message(data()); }
@@ -91,8 +93,17 @@
     render();
   }
 
+  // Plan buttons preselect the package in the form
+  document.querySelectorAll('[data-plan]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      if (!form) return;
+      var r = form.querySelector('input[name="plan"][value="' + a.getAttribute('data-plan') + '"]');
+      if (r) { r.checked = true; r.dispatchEvent(new Event('change', { bubbles: true })); }
+    });
+  });
+
   // Reveal on scroll
-  var els = document.querySelectorAll('.who-grid p, .steps li, .proof-list li, .faq details, .sec-head, .proof-in > div');
+  var els = document.querySelectorAll('.plan, .who-grid p, .steps li, .proof-list li, .faq details, .sec-head, .proof-in > div');
   if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });

@@ -4,7 +4,7 @@
   "slug": "bimbingan-1-on-1",
   "title": "Bimbingan 1-on-1 — Landing Page Konsultasi",
   "tagline": "Landing page servis konsultasi yang menukar minat kepada tempahan WhatsApp yang tersusun.",
-  "description": "Landing page untuk servis bimbingan 1-on-1 MHM CENTER: Claude, Codex, Meta Ads, closing dan marketing. Pelawat memilih topik dalam tab interaktif, kemudian borang tempahan menyusun mesej WhatsApp yang lengkap sebelum dihantar.",
+  "description": "Landing page untuk servis bimbingan 1-on-1 MHM CENTER: Claude, Codex, Meta Ads, closing dan marketing. Pelawat memilih topik dalam tab interaktif, membandingkan tiga pakej harga, kemudian borang tempahan menyusun mesej WhatsApp yang lengkap sebelum dihantar.",
   "category": "landing-page",
   "projectType": "Landing Page Servis",
   "technologies": [
@@ -51,6 +51,18 @@
       "srcset": {
         "800": "/projects/bimbingan-1-on-1/topik-800.webp",
         "1600": "/projects/bimbingan-1-on-1/topik-1600.webp"
+      }
+    },
+    {
+      "src": "/projects/bimbingan-1-on-1/harga-1600.webp",
+      "alt": "Tiga pakej harga: Sesi Diagnostik RM50, Sesi 1-on-1 RM150 dan Pakej Bimbingan RM399",
+      "width": 1600,
+      "height": 1000,
+      "caption": "Harga: tiga pakej berperingkat dengan syarat yang jelas di bawahnya.",
+      "frame": "desktop",
+      "srcset": {
+        "800": "/projects/bimbingan-1-on-1/harga-800.webp",
+        "1600": "/projects/bimbingan-1-on-1/harga-1600.webp"
       }
     },
     {
@@ -110,15 +122,19 @@
   "caseStudy": {
     "intro": "Landing page untuk servis MHM CENTER sendiri: bimbingan 1-on-1 bagi founder dan peniaga yang mahu guna AI dan marketing digital dengan lebih berkesan.",
     "challenge": "Servis konsultasi sukar dijual kerana pelanggan tidak nampak apa yang mereka akan dapat. Lima topik yang berbeza (Claude, Codex, Meta Ads, closing dan marketing) juga boleh mengelirukan jika semuanya dilonggok dalam satu senarai panjang.",
-    "solution": "Setiap topik diberi tab sendiri yang menerangkan apa yang dibuat dalam sesi dan apa yang dibawa pulang. Proses dijelaskan dalam empat langkah, bukti kerja dipautkan ke projek sebenar dalam portfolio, dan borang tempahan menyusun mesej WhatsApp supaya pertanyaan pertama sudah lengkap. Harga tidak dipaparkan; ia dimaklumkan selepas skop difahami.",
+    "solution": "Setiap topik diberi tab sendiri yang menerangkan apa yang dibuat dalam sesi dan apa yang dibawa pulang. Proses dijelaskan dalam empat langkah, bukti kerja dipautkan ke projek sebenar dalam portfolio, dan borang tempahan menyusun mesej WhatsApp supaya pertanyaan pertama sudah lengkap. Harga dipaparkan dalam tiga pakej, bermula dengan sesi diagnostik berharga rendah supaya pelawat yang masih ragu boleh mula kecil.",
     "features": [
       {
         "title": "Tab topik interaktif",
         "description": "Lima topik dalam tab yang boleh digunakan dengan tetikus, sentuhan atau papan kekunci (anak panah, Home, End)."
       },
       {
+        "title": "Harga berperingkat",
+        "description": "Tiga pakej (Diagnostik RM50, 1-on-1 RM150, Pakej Bimbingan RM399) dengan syarat yang jelas. Butang setiap pakej terus memilih pakej itu dalam borang tempahan."
+      },
+      {
         "title": "Tempahan melalui WhatsApp",
-        "description": "Pilih topik, tahap, matlamat dan masa yang sesuai; mesej disusun secara langsung dan dibuka di WhatsApp untuk pelawat hantar sendiri."
+        "description": "Pilih pakej, topik, tahap, matlamat dan masa yang sesuai; mesej disusun secara langsung dan dibuka di WhatsApp untuk pelawat hantar sendiri."
       },
       {
         "title": "Pengesahan borang",

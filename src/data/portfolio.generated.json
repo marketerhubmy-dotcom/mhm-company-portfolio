@@ -1293,7 +1293,11 @@
           "title": "Tab topik interaktif"
         },
         {
-          "description": "Pilih topik, tahap, matlamat dan masa yang sesuai; mesej disusun secara langsung dan dibuka di WhatsApp untuk pelawat hantar sendiri.",
+          "description": "Tiga pakej (Diagnostik RM50, 1-on-1 RM150, Pakej Bimbingan RM399) dengan syarat yang jelas. Butang setiap pakej terus memilih pakej itu dalam borang tempahan.",
+          "title": "Harga berperingkat"
+        },
+        {
+          "description": "Pilih pakej, topik, tahap, matlamat dan masa yang sesuai; mesej disusun secara langsung dan dibuka di WhatsApp untuk pelawat hantar sendiri.",
           "title": "Tempahan melalui WhatsApp"
         },
         {
@@ -1318,7 +1322,7 @@
         }
       ],
       "intro": "Landing page untuk servis MHM CENTER sendiri: bimbingan 1-on-1 bagi founder dan peniaga yang mahu guna AI dan marketing digital dengan lebih berkesan.",
-      "solution": "Setiap topik diberi tab sendiri yang menerangkan apa yang dibuat dalam sesi dan apa yang dibawa pulang. Proses dijelaskan dalam empat langkah, bukti kerja dipautkan ke projek sebenar dalam portfolio, dan borang tempahan menyusun mesej WhatsApp supaya pertanyaan pertama sudah lengkap. Harga tidak dipaparkan; ia dimaklumkan selepas skop difahami.",
+      "solution": "Setiap topik diberi tab sendiri yang menerangkan apa yang dibuat dalam sesi dan apa yang dibawa pulang. Proses dijelaskan dalam empat langkah, bukti kerja dipautkan ke projek sebenar dalam portfolio, dan borang tempahan menyusun mesej WhatsApp supaya pertanyaan pertama sudah lengkap. Harga dipaparkan dalam tiga pakej, bermula dengan sesi diagnostik berharga rendah supaya pelawat yang masih ragu boleh mula kecil.",
       "tryIt": [
         "Tekan setiap tab topik untuk melihat apa yang dibuat dalam sesi.",
         "Cuba hantar borang kosong untuk melihat pengesahan, kemudian isi dan lihat pratonton mesej berubah.",
@@ -1327,7 +1331,7 @@
     },
     "category": "landing-page",
     "demoUrl": "https://web.mhmacademy.site/konsultasi/",
-    "description": "Landing page untuk servis bimbingan 1-on-1 MHM CENTER: Claude, Codex, Meta Ads, closing dan marketing. Pelawat memilih topik dalam tab interaktif, kemudian borang tempahan menyusun mesej WhatsApp yang lengkap sebelum dihantar.",
+    "description": "Landing page untuk servis bimbingan 1-on-1 MHM CENTER: Claude, Codex, Meta Ads, closing dan marketing. Pelawat memilih topik dalam tab interaktif, membandingkan tiga pakej harga, kemudian borang tempahan menyusun mesej WhatsApp yang lengkap sebelum dihantar.",
     "displayOrder": 19,
     "featured": false,
     "galleryImages": [
@@ -1352,6 +1356,18 @@
         "srcset": {
           "800": "/projects/bimbingan-1-on-1/topik-800.webp",
           "1600": "/projects/bimbingan-1-on-1/topik-1600.webp"
+        },
+        "width": 1600
+      },
+      {
+        "alt": "Tiga pakej harga: Sesi Diagnostik RM50, Sesi 1-on-1 RM150 dan Pakej Bimbingan RM399",
+        "caption": "Harga: tiga pakej berperingkat dengan syarat yang jelas di bawahnya.",
+        "frame": "desktop",
+        "height": 1000,
+        "src": "/projects/bimbingan-1-on-1/harga-1600.webp",
+        "srcset": {
+          "800": "/projects/bimbingan-1-on-1/harga-800.webp",
+          "1600": "/projects/bimbingan-1-on-1/harga-1600.webp"
         },
         "width": 1600
       },
