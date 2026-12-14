@@ -18,6 +18,27 @@ const SYNAX = 'https://synaxhq.site';
 const ACADEMY = 'https://mhmacademy.site';
 // Clinic demo lives inside this site; override with KLINIK_BASE=http://localhost:4173/demo/website-bisnes/ before deploy.
 const KLINIK = process.env.KLINIK_BASE || 'https://web.mhmacademy.site/demo/website-bisnes/';
+// Consultation landing page (also inside this site); override with KONSULTASI_BASE before deploy.
+const KONSULTASI = process.env.KONSULTASI_BASE || 'https://web.mhmacademy.site/konsultasi/';
+
+/** Open the consultation page with scroll-reveal settled and the board animation finished. */
+async function konsultasi(page, sel, offset = 0) {
+  await page.goto(KONSULTASI, { waitUntil: 'networkidle' });
+  await page.evaluate(() => document.querySelectorAll('.reveal').forEach((e) => e.classList.add('in')));
+  if (sel) { await page.locator(sel).first().scrollIntoViewIfNeeded(); await page.evaluate((o) => scrollBy(0, o), offset); }
+  await page.waitForTimeout(1400);
+}
+/** Fill the booking form with an obviously fictional sample (nothing is sent). */
+async function konsultasiForm(page) {
+  // Click the visible chips (centred first so the sticky header never covers them).
+  const pick = async (sel) => { const l = page.locator(sel); await l.evaluate((e) => e.scrollIntoView({ block: 'center' })); await l.click(); };
+  for (const t of ['Meta Ads', 'Closing']) await pick(`input[name="topic"][value="${t}"]`);
+  await pick('input[name="level"][value="Dah cuba, belum konsisten"]');
+  await page.fill('#f-name', 'Nama Contoh');
+  await page.fill('#f-biz', 'Produk kesihatan (contoh)');
+  await page.fill('#f-goal', 'Iklan Meta dah berjalan tapi lead sikit, dan ramai tanya harga tapi tak beli.');
+  await page.selectOption('#f-time', 'Hari bekerja, malam');
+}
 
 /** MHM Academy shows live "X telah membeli ..." purchase toasts with buyer names.
  *  Those are personal data: hide them before any capture. */
@@ -124,6 +145,13 @@ const SHOTS = [
       await p.fill('#appt-date', d); await p.locator('#appt-date').dispatchEvent('change');
       await p.locator('#appt-slots').scrollIntoViewIfNeeded(); await p.evaluate(() => scrollBy(0, -260)); await p.waitForTimeout(500);
     } },
+  // ---- Bimbingan 1-on-1 landing page (MHM's own offer, inside this site) ----
+  { slug: 'bimbingan-1-on-1', name: 'hero', ctx: desktop, run: (p) => konsultasi(p) },
+  { slug: 'bimbingan-1-on-1', name: 'topik', ctx: desktop, run: async (p) => { await konsultasi(p, '#topik', 20); await p.click('#tab-meta'); await p.waitForTimeout(500); } },
+  { slug: 'bimbingan-1-on-1', name: 'cara-sesi', ctx: desktop, run: (p) => konsultasi(p, '#cara', -40) },
+  { slug: 'bimbingan-1-on-1', name: 'tempahan', ctx: desktop, run: async (p) => { await konsultasi(p, '#tempah', 0); await konsultasiForm(p); await p.evaluate(() => { const r = document.querySelector('#book-form fieldset:nth-of-type(2)').getBoundingClientRect(); scrollBy(0, r.top - 90); }); await p.waitForTimeout(400); } },
+  { slug: 'bimbingan-1-on-1', name: 'mobile-hero', ctx: mobile, run: (p) => konsultasi(p) },
+  { slug: 'bimbingan-1-on-1', name: 'mobile-tempahan', ctx: mobile, run: async (p) => { await konsultasi(p, '#book-form', -10); await konsultasiForm(p); await p.locator('#preview').scrollIntoViewIfNeeded(); await p.evaluate(() => scrollBy(0, 260)); await p.waitForTimeout(500); } },
 ];
 
 (async () => {
