@@ -1286,6 +1286,156 @@
   {
     "approvedForPublic": true,
     "caseStudy": {
+      "challenge": "Servis konsultasi sukar dijual kerana pelanggan tidak nampak apa yang mereka akan dapat. Lima topik yang berbeza (Claude, Codex, Meta Ads, closing dan marketing) juga boleh mengelirukan jika semuanya dilonggok dalam satu senarai panjang.",
+      "features": [
+        {
+          "description": "Lima topik dalam tab yang boleh digunakan dengan tetikus, sentuhan atau papan kekunci (anak panah, Home, End).",
+          "title": "Tab topik interaktif"
+        },
+        {
+          "description": "Pilih topik, tahap, matlamat dan masa yang sesuai; mesej disusun secara langsung dan dibuka di WhatsApp untuk pelawat hantar sendiri.",
+          "title": "Tempahan melalui WhatsApp"
+        },
+        {
+          "description": "Topik dan nama diwajibkan, dengan mesej ralat yang jelas; WhatsApp tidak dibuka selagi maklumat belum lengkap.",
+          "title": "Pengesahan borang"
+        },
+        {
+          "description": "Pautan ke projek dalam portfolio yang berkaitan dengan topik bimbingan, bukan testimoni rekaan.",
+          "title": "Bukti kerja sebenar"
+        },
+        {
+          "description": "FAQ menyatakan tiada jaminan hasil, tiada permintaan kata laluan dan penafian tanda dagangan Anthropic, OpenAI dan Meta.",
+          "title": "Jelas tentang batasan"
+        },
+        {
+          "description": "Statik tanpa framework atau skrip pihak ketiga, fon dihoskan sendiri, butang tempahan terapung di telefon dan kandungan tetap kelihatan tanpa JavaScript.",
+          "title": "Mobile-first & ringan"
+        },
+        {
+          "description": "Tajuk, deskripsi, URL kanonikal, data berstruktur Service dan imej Open Graph untuk perkongsian di media sosial.",
+          "title": "SEO & perkongsian"
+        }
+      ],
+      "intro": "Landing page untuk servis MHM CENTER sendiri: bimbingan 1-on-1 bagi founder dan peniaga yang mahu guna AI dan marketing digital dengan lebih berkesan.",
+      "solution": "Setiap topik diberi tab sendiri yang menerangkan apa yang dibuat dalam sesi dan apa yang dibawa pulang. Proses dijelaskan dalam empat langkah, bukti kerja dipautkan ke projek sebenar dalam portfolio, dan borang tempahan menyusun mesej WhatsApp supaya pertanyaan pertama sudah lengkap. Harga tidak dipaparkan; ia dimaklumkan selepas skop difahami.",
+      "tryIt": [
+        "Tekan setiap tab topik untuk melihat apa yang dibuat dalam sesi.",
+        "Cuba hantar borang kosong untuk melihat pengesahan, kemudian isi dan lihat pratonton mesej berubah.",
+        "Buka laman pada telefon dan tatal ke bawah untuk melihat butang tempahan terapung."
+      ]
+    },
+    "category": "landing-page",
+    "demoUrl": "https://web.mhmacademy.site/konsultasi/",
+    "description": "Landing page untuk servis bimbingan 1-on-1 MHM CENTER: Claude, Codex, Meta Ads, closing dan marketing. Pelawat memilih topik dalam tab interaktif, kemudian borang tempahan menyusun mesej WhatsApp yang lengkap sebelum dihantar.",
+    "displayOrder": 19,
+    "featured": false,
+    "galleryImages": [
+      {
+        "alt": "Hero landing page bimbingan 1-on-1 dengan tajuk, butang tempahan dan kad agenda sesi",
+        "caption": "Hero: tawaran jelas dalam satu ayat, dua butang tindakan dan contoh agenda sesi.",
+        "frame": "desktop",
+        "height": 1000,
+        "src": "/projects/bimbingan-1-on-1/hero-1600.webp",
+        "srcset": {
+          "800": "/projects/bimbingan-1-on-1/hero-800.webp",
+          "1600": "/projects/bimbingan-1-on-1/hero-1600.webp"
+        },
+        "width": 1600
+      },
+      {
+        "alt": "Tab topik Meta Ads dengan senarai perkara yang dibuat dalam sesi dan hasil yang dibawa pulang",
+        "caption": "Topik: lima tab, setiap satu menerangkan apa yang dibuat dan apa yang anda bawa pulang.",
+        "frame": "desktop",
+        "height": 1000,
+        "src": "/projects/bimbingan-1-on-1/topik-1600.webp",
+        "srcset": {
+          "800": "/projects/bimbingan-1-on-1/topik-800.webp",
+          "1600": "/projects/bimbingan-1-on-1/topik-1600.webp"
+        },
+        "width": 1600
+      },
+      {
+        "alt": "Empat langkah cara sesi berjalan",
+        "caption": "Cara sesi: empat langkah dari tempahan hingga langkah seterusnya.",
+        "frame": "desktop",
+        "height": 1000,
+        "src": "/projects/bimbingan-1-on-1/cara-sesi-1600.webp",
+        "srcset": {
+          "800": "/projects/bimbingan-1-on-1/cara-sesi-800.webp",
+          "1600": "/projects/bimbingan-1-on-1/cara-sesi-1600.webp"
+        },
+        "width": 1600
+      },
+      {
+        "alt": "Borang tempahan dengan pilihan tahap, nama, matlamat dan pratonton mesej WhatsApp",
+        "caption": "Tempahan: borang menyusun mesej WhatsApp secara langsung (data contoh).",
+        "frame": "desktop",
+        "height": 1000,
+        "src": "/projects/bimbingan-1-on-1/tempahan-1600.webp",
+        "srcset": {
+          "800": "/projects/bimbingan-1-on-1/tempahan-800.webp",
+          "1600": "/projects/bimbingan-1-on-1/tempahan-1600.webp"
+        },
+        "width": 1600
+      },
+      {
+        "alt": "Hero landing page pada telefon",
+        "caption": "Mobile-first: tajuk dan butang utama dalam skrin pertama.",
+        "frame": "mobile",
+        "height": 1688,
+        "src": "/projects/bimbingan-1-on-1/mobile-hero-780.webp",
+        "srcset": {
+          "390": "/projects/bimbingan-1-on-1/mobile-hero-390.webp",
+          "780": "/projects/bimbingan-1-on-1/mobile-hero-780.webp"
+        },
+        "width": 780
+      },
+      {
+        "alt": "Pratonton mesej dan butang WhatsApp pada telefon",
+        "caption": "Borang mudah diisi di telefon, dengan butang WhatsApp yang besar.",
+        "frame": "mobile",
+        "height": 1688,
+        "src": "/projects/bimbingan-1-on-1/mobile-tempahan-780.webp",
+        "srcset": {
+          "390": "/projects/bimbingan-1-on-1/mobile-tempahan-390.webp",
+          "780": "/projects/bimbingan-1-on-1/mobile-tempahan-780.webp"
+        },
+        "width": 780
+      }
+    ],
+    "id": "bimbingan-1-on-1",
+    "projectType": "Landing Page Servis",
+    "repositoryReference": null,
+    "slug": "bimbingan-1-on-1",
+    "source": "manual",
+    "status": "production",
+    "tagline": "Landing page servis konsultasi yang menukar minat kepada tempahan WhatsApp yang tersusun.",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Mobile-first",
+      "SEO & Open Graph"
+    ],
+    "thumbnail": {
+      "alt": "Hero landing page bimbingan 1-on-1 dengan tajuk, butang tempahan dan kad agenda sesi",
+      "caption": "Hero: tawaran jelas dalam satu ayat, dua butang tindakan dan contoh agenda sesi.",
+      "frame": "desktop",
+      "height": 1000,
+      "src": "/projects/bimbingan-1-on-1/hero-1600.webp",
+      "srcset": {
+        "800": "/projects/bimbingan-1-on-1/hero-800.webp",
+        "1600": "/projects/bimbingan-1-on-1/hero-1600.webp"
+      },
+      "width": 1600
+    },
+    "title": "Bimbingan 1-on-1 — Landing Page Konsultasi",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "approvedForPublic": true,
+    "caseStudy": {
       "challenge": "Pembeli produk kesihatan di Malaysia kebanyakannya membeli melalui telefon dan biasa dengan susun atur marketplace. Halaman perlu meyakinkan tanpa dakwaan berlebihan, menerangkan harga pakej dengan jelas dan memudahkan pesanan COD.",
       "demoNotes": [
         "Dihoskan sebagai demo portfolio di demo-aina-herb.pages.dev.",

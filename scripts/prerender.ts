@@ -44,6 +44,9 @@ for (const route of routes) {
 }
 writeFileSync(join(DIST, '404.html'), page('/__404__'));
 
+// Standalone static pages in public/ that should be indexed (demos under /demo/ stay noindex).
+const STATIC_PAGES = ['/konsultasi/'];
+
 // sitemap.xml + robots.txt
 const lastmod = (route: string) => mod.projects.find((p) => route === `/kerja/${p.slug}`)?.updatedAt;
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
@@ -51,6 +54,7 @@ const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 ${routes
   .map((r) => `  <url><loc>${mod.site.url}${r === '/' ? '/' : r}</loc>${lastmod(r) ? `<lastmod>${lastmod(r)}</lastmod>` : ''}</url>`)
   .join('\n')}
+${STATIC_PAGES.map((r) => `  <url><loc>${mod.site.url}${r}</loc></url>`).join('\n')}
 </urlset>
 `;
 writeFileSync(join(DIST, 'sitemap.xml'), sitemap);
