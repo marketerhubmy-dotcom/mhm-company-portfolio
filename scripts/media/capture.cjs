@@ -148,6 +148,7 @@ const SHOTS = [
   // ---- Bimbingan 1-on-1 landing page (MHM's own offer, inside this site) ----
   { slug: 'bimbingan-1-on-1', name: 'hero', ctx: desktop, run: (p) => konsultasi(p) },
   { slug: 'bimbingan-1-on-1', name: 'topik', ctx: desktop, run: async (p) => { await konsultasi(p, '#topik', 20); await p.click('#tab-meta'); await p.waitForTimeout(500); } },
+  { slug: 'bimbingan-1-on-1', name: 'harga', ctx: desktop, run: async (p) => { await konsultasi(p); await p.evaluate(() => scrollBy(0, document.getElementById('harga').getBoundingClientRect().top - 10)); await p.waitForTimeout(600); } },
   { slug: 'bimbingan-1-on-1', name: 'cara-sesi', ctx: desktop, run: (p) => konsultasi(p, '#cara', -40) },
   { slug: 'bimbingan-1-on-1', name: 'tempahan', ctx: desktop, run: async (p) => { await konsultasi(p, '#tempah', 0); await konsultasiForm(p); await p.evaluate(() => { const r = document.querySelector('#book-form fieldset:nth-of-type(2)').getBoundingClientRect(); scrollBy(0, r.top - 90); }); await p.waitForTimeout(400); } },
   { slug: 'bimbingan-1-on-1', name: 'mobile-hero', ctx: mobile, run: (p) => konsultasi(p) },
